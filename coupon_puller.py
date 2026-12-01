@@ -390,7 +390,7 @@ class CouponRequestHandler(BaseHTTPRequestHandler):
 
 def run_web_app(open_browser: bool) -> None:
     host = os.environ.get("HOST", "127.0.0.1")
-    port = int(os.environ.get("PORT", "8765"))
+    port = int(os.environ.get("PORT", "10000"))
     address = f"http://127.0.0.1:{port}"
     server = HTTPServer((host, port), CouponRequestHandler)
     print(f"Serving coupon app on {host}:{port} (press Ctrl+C to stop)")
