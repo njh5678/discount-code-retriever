@@ -4,7 +4,7 @@ services:
     runtime: python
     plan: free
     buildCommand: pip install requests
-    startCommand: python coupon_puller.py --serve
+    startCommand: python3 coupon_puller.py --serve
     healthCheckPath: /
     envVars:
       - key: HOST
