@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: discount-code-retriever
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python coupon_puller.py --serve
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
