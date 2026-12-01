@@ -3,7 +3,7 @@ services:
     name: discount-code-retriever
     runtime: python
     plan: free
-    buildCommand: pip install -r requirements.txt
+    buildCommand: pip install requests
     startCommand: python coupon_puller.py --serve
     healthCheckPath: /
     envVars:
